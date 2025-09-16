@@ -1,0 +1,34 @@
+<header class="position-sticky z-3 w-100 top-0">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white ">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.php">
+                    <i class="fa-regular fa-hat-chef"></i> RecipeHub
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.php">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="categories.php">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="areas.php">Areas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.php">About</a>
+                        </li>
+                    </ul>
+                <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search recipes..." aria-label="Search">
+                        <button class="btn btn-outline-secondary me-4" type="submit">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
