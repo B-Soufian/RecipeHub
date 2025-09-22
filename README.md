@@ -78,7 +78,7 @@ Food/
 
 ## 📸 Screenshots
 
-<img width="1920" height="837" alt="image" src="https://github.com/user-attachments/assets/76771338-f34f-4d0f-84b1-508494a8bd09" />
+<img width="1920" height="825" alt="image" src="https://github.com/user-attachments/assets/6bf8eca6-529d-42e5-b105-76351156f274" />
 
 <img width="1917" height="944" alt="image" src="https://github.com/user-attachments/assets/d27c8bd4-1c79-4f24-8021-4a6536b98f48" />
 
@@ -93,8 +93,8 @@ Food/
 
 ## 📝 License
 
-For educational and non-commercial use.  
-Recipes and images from [TheMealDB](https://www.themealdb.com/).
+This project is intended for **educational and non-commercial use only**.  
+All recipes and images are provided by [TheMealDB](https://www.themealdb.com/)
 
 ---
 
